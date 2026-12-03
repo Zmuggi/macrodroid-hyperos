@@ -7,8 +7,8 @@ daily. All five together used **0.4 % of the battery** over 11 hours (batterysta
 
 | What | Where |
 |---|---|
-| 📖 Guide with all background (HyperOS fixes, Shizuku, mobile data) | [XDA thread](https://xdaforums.com/t/DEIN-THREAD) |
-| 💬 Discussion / questions about the macros | [Reddit r/macrodroid](https://www.reddit.com/r/macrodroid/comments/DEIN-BEITRAG) · [MacroDroid forum](https://www.macrodroidforum.com/DEIN-BEITRAG) |
+| 📖 Guide with all background (HyperOS fixes, Shizuku, mobile data) | [XDA thread](https://xdaforums.com/t/guide-xiaomi-15t-pro-hyperos-3-android-17-shizuku-that-survives-reboots-no-more-5g-but-no-internet-and-a-few-more-fixes-no-root.4811338/) |
+| 💬 Discussion / questions about the macros | Reddit r/macrodroid (link follows) · MacroDroid forum (link follows) |
 | 🔧 Shizuku that starts by itself on HyperOS (needed by macros 2, 4, 5) | [shizuku-hyperos-autostart](https://github.com/Zmuggi/shizuku-hyperos-autostart) |
 | 🔑 ShizuKey – ESP32 key for starting Shizuku without a PC | [shizukey](https://github.com/Zmuggi/shizukey) |
 
@@ -70,5 +70,5 @@ MacroDroid (Pro recommended) 6.2.9 or newer, Connectivity Helper (macro 1), Shiz
 Fünf MacroDroid-Makros für Xiaomi HyperOS: WLAN Zuhause (Standort + Auto-Bluetooth), Mobilfunk-Diagnose und
 -Rettung, Spotify im Auto, Shizuku-Wächter, 5G nur bei Display an. Alle werden **deaktiviert** importiert – vorher
 anpassen: Heim-WLAN `MeinWLAN`, Koordinaten `0.000000`, Auto `MEIN AUTO`, ShizuKey `ShizuKey-XXXX`.
-Anleitung und Hintergründe: [XDA-Thread](https://xdaforums.com/t/DEIN-THREAD) · Fragen: [Reddit](https://www.reddit.com/r/macrodroid/comments/DEIN-BEITRAG) / [MacroDroid-Forum](https://www.macrodroidforum.com/DEIN-BEITRAG) ·
+Anleitung und Hintergründe: [XDA-Thread](https://xdaforums.com/t/guide-xiaomi-15t-pro-hyperos-3-android-17-shizuku-that-survives-reboots-no-more-5g-but-no-internet-and-a-few-more-fixes-no-root.4811338/) · Fragen: Reddit (link follows) / MacroDroid-Forum (link follows) ·
 Shizuku mit Autostart: [shizuku-hyperos-autostart](https://github.com/Zmuggi/shizuku-hyperos-autostart) · ShizuKey: [shizukey](https://github.com/Zmuggi/shizukey).
